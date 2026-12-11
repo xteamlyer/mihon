@@ -138,4 +138,16 @@
         <item quantity="many">%1$d ошибок обновлений</item>
         <item quantity="other">%1$d ошибок обновлений</item>
     </plurals>
+    <plurals name="auto_scroll_interval">
+        <item quantity="one">%1$d секунда на экран</item>
+        <item quantity="few">%1$d секунды на экран</item>
+        <item quantity="many">%1$d секунд на экран</item>
+        <item quantity="other">%1$d seconds a screen</item>
+    </plurals>
+    <plurals name="auto_flip_interval">
+        <item quantity="one">%1$d секунда на страницу</item>
+        <item quantity="few">%1$d секунды на страницу</item>
+        <item quantity="many">%1$d секунд на страницу</item>
+        <item quantity="other">%1$d seconds a page</item>
+    </plurals>
 </resources>
